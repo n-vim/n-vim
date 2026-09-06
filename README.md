@@ -1,81 +1,63 @@
 <div align="center">
 
-# Hi, I'm Nitish Vimal
+# Hi, I'm Nitish Vimal 👋
 
 ### Python Developer • CLI Tool Builder • Open Source Learner
 
-I enjoy building clean, useful, and developer-friendly tools with Python.  
-Currently focused on creating practical projects, improving my GitHub profile, and growing as an open-source developer.
+I build clean, useful, developer-friendly tools with Python — and I'm always leveling up my open-source game.
 
-<br>
+<br/>
 
-<a href="https://github.com/n-vim">
-  <img src="https://komarev.com/ghpvc/?username=n-vim&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
-</a>
-<a href="https://github.com/n-vim?tab=followers">
-  <img src="https://img.shields.io/github/followers/n-vim?label=Followers&style=flat&color=0e75b6" alt="GitHub followers" />
-</a>
-<a href="https://github.com/n-vim?tab=repositories">
-  <img src="https://img.shields.io/badge/Public%20Repos-GitHub-181717?style=flat&logo=github" alt="GitHub repositories" />
-</a>
+[![Profile views](https://komarev.com/ghpvc/?username=n-vim&label=Profile%20Views&color=0e75b6&style=for-the-badge)](https://github.com/n-vim)
+[![GitHub followers](https://img.shields.io/github/followers/n-vim?label=Followers&style=for-the-badge&color=0e75b6)](https://github.com/n-vim?tab=followers)
+[![GitHub repositories](https://img.shields.io/badge/Public%20Repos-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/n-vim?tab=repositories)
 
 </div>
 
----
+<br/>
 
-## About Me
+## 🧭 About Me
 
-I am a developer who likes working on simple, clean, and useful software.  
-My main focus is Python, command-line tools, automation, and open-source projects.
+I'm a developer who likes working on **simple, clean, and useful software**. My main focus is Python, command-line tools, automation, and open-source projects.
 
 I believe good projects should be:
 
-- Easy to understand
-- Cleanly structured
-- Useful in real life
-- Well documented
-- Simple to run and improve
+- 🔍 Easy to understand
+- 🧱 Cleanly structured
+- ⚙️ Useful in real life
+- 📝 Well documented
+- 🚀 Simple to run and improve
 
----
+<br/>
 
-## What I Work With
+## 🛠️ What I Work With
 
-<table>
-  <tr>
-    <td><strong>Languages</strong></td>
-    <td>Python, Markdown</td>
-  </tr>
-  <tr>
-    <td><strong>Tools</strong></td>
-    <td>Git, GitHub, VS Code, Terminal</td>
-  </tr>
-  <tr>
-    <td><strong>Focus Areas</strong></td>
-    <td>CLI Tools, Automation, Project Starters, Developer Utilities</td>
-  </tr>
-  <tr>
-    <td><strong>Currently Improving</strong></td>
-    <td>Python packaging, clean architecture, testing, and open-source workflows</td>
-  </tr>
-</table>
+| Category | Details |
+|---|---|
+| **Languages** | Python, Markdown |
+| **Tools** | Git, GitHub, VS Code, Terminal |
+| **Focus Areas** | CLI Tools, Automation, Project Starters, Developer Utilities |
+| **Currently Improving** | Python packaging, clean architecture, testing, open-source workflows |
 
----
+<br/>
 
-## Tech Stack
+## ⚡ Tech Stack
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Markdown-000000?style=flat&logo=markdown&logoColor=white" alt="Markdown" />
-  <img src="https://img.shields.io/badge/CLI-4D4D4D?style=flat&logo=gnubash&logoColor=white" alt="CLI" />
-</p>
+<div align="center">
 
----
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
+![CLI](https://img.shields.io/badge/CLI-4D4D4D?style=for-the-badge&logo=gnubash&logoColor=white)
 
-## Featured Project
+</div>
 
-### Spare Kits
+<br/>
+
+## 🌟 Featured Project
+
+### [Spare Kits](https://github.com/n-vim/spare-kits)
 
 A Python-based starter kit generator for creating clean project structures quickly.
 
@@ -87,41 +69,38 @@ A Python-based starter kit generator for creating clean project structures quick
 - Support reusable templates
 - Make project setup easier from the command line
 
-<a href="https://github.com/n-vim/spare-kits">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=n-vim&repo=spare-kits&theme=default&hide_border=true" alt="Spare Kits repository card" />
-</a>
-
----
-
-## GitHub Stats
-
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=n-vim&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" />
-
-<br><br>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=n-vim&hide_border=true" alt="GitHub streak" />
-
-<br><br>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=n-vim&layout=compact&hide_border=true" alt="Top languages" />
+[![Spare Kits repository card](https://github-readme-stats.vercel.app/api/pin/?username=n-vim&repo=spare-kits&theme=default&hide_border=true)](https://github.com/n-vim/spare-kits)
 
 </div>
 
----
+<br/>
 
-## Current Focus
+## 📊 GitHub Stats
 
-- Building better Python projects
-- Improving CLI development skills
-- Learning clean project architecture
-- Writing better documentation
-- Creating useful open-source tools
+<div align="center">
 
----
+<img src="https://github-readme-stats.vercel.app/api?username=n-vim&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=n-vim&hide_border=true" alt="GitHub streak" height="165"/>
 
-## Goals
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=n-vim&layout=compact&hide_border=true" alt="Top languages"/>
+
+</div>
+
+<br/>
+
+## 🎯 Current Focus
+
+- 🐍 Building better Python projects
+- 💻 Improving CLI development skills
+- 🏗️ Learning clean project architecture
+- 📖 Writing better documentation
+- 🌱 Creating useful open-source tools
+
+<br/>
+
+## 🚀 Goals
 
 - Build practical projects that solve real problems
 - Keep improving code quality
@@ -129,20 +108,20 @@ A Python-based starter kit generator for creating clean project structures quick
 - Create clean and professional repositories
 - Learn by building and sharing
 
----
+<br/>
 
-## Connect
-
-<p>
-  <a href="https://github.com/n-vim">
-    <img src="https://img.shields.io/badge/GitHub-n--vim-181717?style=flat&logo=github" alt="GitHub" />
-  </a>
-</p>
-
----
+## 🤝 Connect
 
 <div align="center">
 
-### Thanks for visiting my profile.
+[![GitHub](https://img.shields.io/badge/GitHub-n--vim-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/n-vim)
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### ✨ Thanks for visiting my profile! ✨
 
 </div>
