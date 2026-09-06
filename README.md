@@ -82,7 +82,7 @@ A Python-based starter kit generator for creating clean project structures quick
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=n-vim&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=n-vim&hide_border=true" alt="GitHub streak" height="165"/>
+<img src="https://streak-stats.demolab.com/?user=n-vim&hide_border=true" alt="GitHub streak" height="165"/>
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=n-vim&layout=compact&hide_border=true" alt="Top languages"/>
 
